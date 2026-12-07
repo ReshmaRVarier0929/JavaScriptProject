@@ -16,7 +16,7 @@ if(mark>=50){
 
 //If Elseif Statement
 
-let mark = 10;
+/*let mark = 10;
 if(mark>=90){
     console.log("Grade A");
 }else if(mark>=80){
@@ -25,4 +25,23 @@ if(mark>=90){
     console.log("Grade C");
 }else{
     console.log("Student Fail");
+}*/
+
+//Switch Statement
+
+let day =3;
+switch (day) {
+    case 1: console.log("Monday");
+    break;
+    case 2: console.log("Tuesday");
+    break;
+    case 3: console.log("Wednesday");
+    break;
+    case 4: console.log("Thursday");
+    break;
+    case 5: console.log("Friday");
+    break;
+    case 6: console.log("Saturday");
+    break;
+    default: console.log("Invalid day");
 }
