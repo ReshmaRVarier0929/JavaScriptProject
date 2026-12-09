@@ -1,3 +1,5 @@
+//Task 5: Multiplication Table of 5
+
 let number = 5;
 
 for(let i=1;i<=10;i++){
