@@ -1,8 +1,8 @@
-/*let number = 5;
+let number = 5;
 
 for(let i=1;i<=10;i++){
     console.log(number + " X " + i + " = " + (number*i));
-}*/
+}
 
 
 //break statement
@@ -16,11 +16,11 @@ for(let i=1;i<=10;i++){
 }*/
 
 //Continue statement
-let num = 5;
+/*let num = 5;
 
 for(let i=1;i<=10;i++){
     if(i===3){
         continue;
     }
     console.log(num + " X " + i + " = " + (num*i));
-}
+}*/
