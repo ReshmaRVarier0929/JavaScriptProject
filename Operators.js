@@ -19,7 +19,7 @@ console.log(c /=5);//c=c/5*/
 
 //Comparison operator: to compare 2 values
 
-/*let a = 10;
+let a = 10;
 let b = 20;
 console.log(a==b);
 console.log(a===b);//strict equal, checking the datatypes and values
@@ -28,7 +28,7 @@ console.log(a!==b);
 console.log(a<b);
 console.log(a>b);
 console.log(a<=b);
-console.log(a>=b);*/
+console.log(a>=b);
 
 //Logical Operators
 
@@ -40,6 +40,6 @@ console.log(!hasid);*/
 
 //Ternory Operator
 
-let age = 20;
+/*let age = 20;
 let result = age>=18 ? "eligible":"not eligible";
-console.log(result);
+console.log(result);*/
