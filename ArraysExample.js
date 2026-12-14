@@ -21,11 +21,11 @@ students.forEach(function(name){
 });*/
 
 
-/*let fruits = ["Apple", "Banana", "Mango", "Orange"];
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
 fruits.forEach(function(fruit,index){
    console.log("index", index);
    console.log("fruit", fruit);
-});*/
+});
 
 //map method
 //integer

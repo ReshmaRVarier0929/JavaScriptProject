@@ -1,6 +1,6 @@
 //Asynchronous callback
 
-/*function login(callback) {
+function login(callback) {
 setTimeout(() => {
     console.log("Login Successful");
     callback();
@@ -9,4 +9,9 @@ setTimeout(() => {
 function dashboard(){
     console.log("Welcome Dashboard");
 }
-login(dashboard);*/
+login(dashboard);
+
+
+
+
+

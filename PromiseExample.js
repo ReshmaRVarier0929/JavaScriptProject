@@ -29,7 +29,7 @@ console.log(error);
 console.log("Process Completed");
 });*/
 
-let promise = new Promise((resolve,reject)=>{
+/*let promise = new Promise((resolve,reject)=>{
     reject("Login Failed");
 });
 promise.then((result)=>{
@@ -40,4 +40,22 @@ console.log(error);
 })
 .finally(()=>{
 console.log("Process Completed");
-});
+});*/
+
+//Async Await: used to handle asynchronous operations in a synchronous manner. It can only be used inside an async function. It waits for the promise to resolve or reject before moving to the next line of code.
+
+function getData(){
+  return new Promise((resolve)=>{
+        setTimeout(()=>{
+            resolve("Data Received");
+        },2000);
+    });
+}
+
+async function display(){
+    let result = await getData();
+    console.log(result);
+    console.log("END");
+}
+display();  
+
