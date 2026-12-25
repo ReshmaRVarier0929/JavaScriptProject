@@ -7,4 +7,4 @@ console.log("Login User:", this.userName);
 }
 }
 let test = new LoginTest("admin");
-test.displayUser();
+test.displayUser(); 
